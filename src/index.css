@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root {
+  /* Base neutrals — cool slate, not pure gray */
+  --color-bg: #F7F9FA;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #EEF2F3;
+  --color-border: #DDE3E5;
+  --color-border-strong: #C2CBCE;
+
+  --color-text-primary: #16232A;
+  --color-text-secondary: #526069;
+  --color-text-muted: #8A959A;
+
+  /* Primary accent — deep clinical teal (NOT purple) */
+  --color-primary: #0F6E6A;
+  --color-primary-hover: #0B5A57;
+  --color-primary-tint: #E4F1F0;
+
+  /* Secondary accent — muted slate blue */
+  --color-secondary: #3E5C76;
+  --color-secondary-tint: #E9EEF3;
+
+  /* Diagnostic status colors — desaturated, clinical */
+  --color-status-normal: #2E7D5B;
+  --color-status-normal-bg: #E7F3ED;
+  --color-status-epileptic: #B23A48;
+  --color-status-epileptic-bg: #FBEBEC;
+  --color-status-alzheimers: #B8863A;
+  --color-status-alzheimers-bg: #FBF2E4;
+
+  /* XAI accent colors — used inside visualizations */
+  --color-xai-shap: #0F6E6A;
+  --color-xai-gradcam: #B8863A;
+  --color-xai-lime: #3E5C76;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  --shadow-card: 0 1px 2px rgba(22, 35, 42, 0.04), 0 2px 8px rgba(22, 35, 42, 0.06);
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+  padding: 0;
+}
+
+.font-mono-clinical {
+  font-family: 'IBM Plex Mono', 'JetBrains Mono', monospace;
+}
+
+/* Custom scrollbar for clinical charts and data lists */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-surface-alt);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-strong);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-muted);
+}
+
+@media print {
+  body {
+    background-color: #FFFFFF !important;
+    color: #000000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}
+

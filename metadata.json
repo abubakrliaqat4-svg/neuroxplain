@@ -1,0 +1,6 @@
+{
+  "name": "NeuroXplain",
+  "description": "Clinical EEG Diagnostic & Explainable AI (XAI) Decision Support System",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
